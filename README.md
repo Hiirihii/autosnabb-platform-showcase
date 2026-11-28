@@ -8,8 +8,9 @@ A web platform for collecting first-person video demonstrations of car-interior 
 
 | | |
 | --- | --- |
-| **Status** | Working internal MVP. Started July 2026; about 40 commits |
+| **Status** | Functional prototype (internal MVP); not a public service. Started July 2026; about 40 commits |
 | **Domain** | Robotics / AI training-data collection |
+| **Type** | Workflow and data-collection product; no LLM features |
 | **Stack** | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Supabase (PostgreSQL, Auth, Storage), Nodemailer |
 | **My role** | Product owner and designer; directed AI-assisted implementation (see [How this was built](#how-this-was-built)) |
 
@@ -148,10 +149,6 @@ My contribution:
 - **Key design choices:** token and PIN based contributor access, signed direct uploads, the dataset → task → submission structure.
 - **Working method:** building in small vertical increments (dataset management → tasks → review → upload → contributor access → email), reviewing and testing each, and keeping agent instructions in the repository.
 - **Product ownership:** deciding priorities, scope and what the platform should and should not do.
-
-## Relevance to agentic AI work
-
-This project contains no LLM features. It shows a data-collection workflow with consent, access control and human review of submissions, which is the kind of process an agent could later assist (for example automatic video-quality checks, listed under next steps). That is not implemented. The agentic work is in [security-questionnaire-agent-showcase](https://github.com/Hiirihii/security-questionnaire-agent-showcase).
 
 ## Contact
 
