@@ -8,7 +8,8 @@ A web platform for collecting first-person video demonstrations of car-interior 
 
 | | |
 | --- | --- |
-| **Status** | Functional prototype (internal MVP); not a public service. Started July 2026; about 40 commits |
+| **Status** | **Deployed** MVP: https://www.autosnabb.com (reachable, served from Vercel; public site, `/apply` form and admin login respond, admin area redirects unauthenticated users; verified 2026-11-28). Started July 2026; about 40 commits |
+| **Adoption** | Not claimed. This repository does not state contributor, submission or customer numbers; deployment does not imply commercial adoption |
 | **Domain** | Robotics / AI training-data collection |
 | **Type** | Workflow and data-collection product; no LLM features |
 | **Stack** | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Supabase (PostgreSQL, Auth, Storage), Nodemailer |
