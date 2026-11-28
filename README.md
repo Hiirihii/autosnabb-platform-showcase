@@ -4,6 +4,8 @@ A web platform for collecting first-person video demonstrations of car-interior 
 
 > **This is a showcase repository.** It describes the product, its architecture and my role in it. The application source code is private and is intentionally not published here. For the company-level vision, see [Autosnabb](https://github.com/Hiirihii/autosnabb).
 
+> The full source code is maintained in a private repository and is available for technical review upon request.
+
 | | |
 | --- | --- |
 | **Status** | Working internal MVP. Started July 2026; about 40 commits |
@@ -146,6 +148,10 @@ My contribution:
 - **Key design choices:** token and PIN based contributor access, signed direct uploads, the dataset → task → submission structure.
 - **Working method:** building in small vertical increments (dataset management → tasks → review → upload → contributor access → email), reviewing and testing each, and keeping agent instructions in the repository.
 - **Product ownership:** deciding priorities, scope and what the platform should and should not do.
+
+## Relevance to agentic AI work
+
+This project contains no LLM features. It shows a data-collection workflow with consent, access control and human review of submissions, which is the kind of process an agent could later assist (for example automatic video-quality checks, listed under next steps). That is not implemented. The agentic work is in [security-questionnaire-agent-showcase](https://github.com/Hiirihii/security-questionnaire-agent-showcase).
 
 ## Contact
 
